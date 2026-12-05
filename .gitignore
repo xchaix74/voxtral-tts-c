@@ -49,3 +49,5 @@ fat/
 weights
 # dev.sh build dir - local only
 .cg-build-wheels/
+# dev.sh build dir - local only
+.cg-build-wheels/
