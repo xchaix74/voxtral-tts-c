@@ -1,5 +1,15 @@
 # CHANGELOG — Voxtral-TTS-C
 
+## 1.0.0-fat - 2026-12-06 - FAT GPU
+
+- Pure C CUDA sm_120, CUDA 13.5.0, GPU ONLY, no CPU fallback
+- Port 9146 FAT (9145 STD), VOXTRAL_PORT env
+- OpenAI POST /v1/audio/speech, default opus, volume+alimiter, no loudnorm, ffmpeg -nostdin
+- dev-c.sh CG pool-first, Dockerfile ARG CG_AVAILABLE, do_start gpus+weights
+- DockerHub xchaix74/voxtral-tts-c:fat + :1.0.0-fat digest 171cee36c866
+- Test EN1 transcripts/en/1.txt 205 chars: 157K opus, 17.44s, clear English female
+
+
 All changes in English. Chat in Bahasa Melayu Malaysia.
 
 ## [STD 1.0.0] — 2026-12-05 — CPU STD
