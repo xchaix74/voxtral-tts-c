@@ -123,11 +123,30 @@ do_status() {
 cmd="${1:-install}"
 case "${cmd}" in
   install)
-    [STRIPPED 133 bytes] || true
+      detect_dockerfile
+      detect_service
+      detect_cg
+      fetch_cg_config
+      collect_specs
+      capture_old_image
+      do_build
+      cleanup_wheels
+      do_prune
+      do_push
+      do_selftest || true
     do_status
     ;;
   build)
-    [STRIPPED 126 bytes] || true
+      detect_dockerfile
+      detect_service
+      detect_cg
+      fetch_cg_config
+      collect_specs
+      capture_old_image
+      do_build
+      cleanup_wheels
+      do_prune
+      do_selftest || true
     do_status
     ;;
   push)
