@@ -1,0 +1,5 @@
+gcc
+build-essential
+make
+libopenblas-dev
+ffmpeg

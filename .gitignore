@@ -44,10 +44,15 @@ Thumbs.db
 .vscode/
 .idea/
 *~
-# STD upload only - hold FAT, upload after STD complete
-fat/
+# FAT now released - STD + FAT both uploaded
 weights
 # dev.sh build dir - local only
 .cg-build-wheels/
+.cg-build-debs/
 # dev.sh build dir - local only
 .cg-build-wheels/
+.cg-build-debs/
+
+# FAT binaries - local only, built by Dockerfile
+voxtral_server
+voxtral_tts_cuda
