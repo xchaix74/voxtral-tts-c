@@ -21,7 +21,7 @@ Show less
 voxtral-tts-c/
 docs/ — STD docs
 src/ — STD source, CPU only
-fat/ — FAT fork from src/, CUDA sm_120 only (NOT built yet)
+fat/ — FAT fork from src/, CUDA sm_120 only, 1.0.0-fat, port 9146, opus default - BUILT + PUSHED
 std/ — STD test outputs, local only, NOT for GitHub
 weights — symlink to ../voxtral-tts/weights, do NOT download again
 
