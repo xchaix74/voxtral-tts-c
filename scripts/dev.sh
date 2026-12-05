@@ -112,8 +112,17 @@ do_push() {
 }
 do_selftest() {
   log "Selftest: docker run --rm ${IMAGE_NAME} --help"
-  docker run --rm "${IMAGE_NAME}" --help 2>&1 | head -20
-  log "Selftest OK: image runs."
+  if out=$(docker run --rm "${IMAGE_NAME}" --help 2>&1); then
+    echo "$out" | head -20
+    if echo "$out" | grep -qi "not found\|error\|GLIBC"; then
+      echo "$out" | head -20
+      die "Selftest FAIL: binary error inside image."
+    fi
+    log "Selftest OK: image runs."
+  else
+    echo "$out" | head -20
+    die "Selftest FAIL: docker run exit non-zero."
+  fi
 }
 do_status() {
   log "Status:"

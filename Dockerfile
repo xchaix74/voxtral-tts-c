@@ -18,7 +18,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 WORKDIR /app
 COPY src/ ./src/
 COPY README.md LICENSE ./
-RUN cd src && make blas && ./voxtral_tts --help 2>&1 | head -20 || true
+RUN cd src && make clean && make blas && ./voxtral_tts --help 2>&1 | head -20 || true
 WORKDIR /app/src
 ENTRYPOINT ["./voxtral_tts"]
 CMD ["--help"]
