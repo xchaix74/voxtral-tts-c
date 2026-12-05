@@ -1,0 +1,49 @@
+# Build artifacts - STD CPU
+*.o
+*.a
+*.so
+voxtral_tts
+test_kernels
+inspect_weights
+inspect_weights.o
+test_kernels.o
+test_kernels_cpu.o
+voxtral_tts_cuda.o
+
+# Test outputs - local only, NOT for GitHub
+std/*.wav
+fat/*.wav
+*.wav
+
+# Weights - reused via symlink, do NOT upload
+weights/
+*.safetensors
+*.pt
+*.bin
+
+# Backups, logs, personal notes
+*.bak.*
+docs.bak.*
+docs/NOTA-*
+docs/CG-*
+docs/STD-*
+docs/CASE-*
+docs/PLAN-*
+docs/RFC-*
+docs/HANDOVER-*
+backups/
+logs/
+db/
+.env
+.cg-token
+.health
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*~
+# STD upload only - hold FAT, upload after STD complete
+fat/
+weights
