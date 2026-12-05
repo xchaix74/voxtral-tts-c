@@ -47,3 +47,5 @@ Thumbs.db
 # STD upload only - hold FAT, upload after STD complete
 fat/
 weights
+# dev.sh build dir - local only
+.cg-build-wheels/
